@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Forum för Fårskallar</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Forum för Fårskallar</h1>
+
+      <h2>Logga in</h2>
+
+      <form>
+        <input type="text" placeholder="Användarnamn" />
+        <input type="password" placeholder="Lösenord" />
+
+        <button type="submit">Logga in</button>
+      </form>
+
+      <p>Har du inget konto?</p>
+
+      <a href="/signup">
+        <button>Skapa konto</button>
+      </a>
+    </div>
+  </body>
+</html>

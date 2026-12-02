@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Skapa konto</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Skapa konto</h1>
+
+      <form>
+        <input type="text" placeholder="Användarnamn" />
+        <input type="password" placeholder="Lösenord" />
+
+        <button type="submit">Registrera</button>
+      </form>
+
+      <a href="/">Tillbaka till login</a>
+    </div>
+  </body>
+</html>
