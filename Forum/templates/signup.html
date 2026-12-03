@@ -2,18 +2,15 @@
 <html>
   <head>
     <title>Skapa konto</title>
-    <link
-      rel="stylesheet"
-      href="{{ url_for('static', filename='style.css') }}"
-    />
+    <link rel="stylesheet" href="/static/style.css" />
   </head>
   <body>
     <div class="container">
       <h1>Skapa konto</h1>
 
-      <form>
-        <input type="text" placeholder="Användarnamn" />
-        <input type="password" placeholder="Lösenord" />
+      <form method="post">
+        <input type="text" name="username" placeholder="Användarnamn" />
+        <input type="password" name="password" placeholder="Lösenord" />
 
         <button type="submit">Registrera</button>
       </form>

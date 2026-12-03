@@ -2,10 +2,7 @@
 <html>
   <head>
     <title>Forum för Fårskallar</title>
-    <link
-      rel="stylesheet"
-      href="{{ url_for('static', filename='style.css') }}"
-    />
+    <link rel="stylesheet" href="/static/style.css" />
   </head>
   <body>
     <div class="container">
@@ -13,9 +10,9 @@
 
       <h2>Logga in</h2>
 
-      <form>
-        <input type="text" placeholder="Användarnamn" />
-        <input type="password" placeholder="Lösenord" />
+      <form method="post">
+        <input type="text" name="username" placeholder="Användarnamn" />
+        <input type="password" name="password" placeholder="Lösenord" />
 
         <button type="submit">Logga in</button>
       </form>
